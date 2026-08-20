@@ -1,0 +1,59 @@
+/* TelaCliente.css */
+
+.container-pedidos {
+    /* Adicione estilos para o container principal aqui se desejar */
+  }
+  
+  .lista-pedidos-cliente {
+    /* Adicione estilos para a lista aqui se desejar */
+  }
+  
+  .card-pedido-cliente {
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+  }
+  
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .card-header h3 {
+    margin: 0;
+  }
+  
+  .card-total {
+    margin-top: 10px;
+    color: #555;
+  }
+  
+  /* --- Estilos base e dinâmicos para a Badge de Status --- */
+  
+  .status-badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+  }
+  
+  .status-pronto {
+    background-color: #d4edda;
+    color: #155724;
+  }
+  
+  .status-em-preparo {
+    background-color: #fff3cd;
+    color: #856404;
+  }
+  
+  .status-saiu-entrega {
+    background-color: #cce5ff;
+    color: #004085;
+  }
+  
+  .status-padrao {
+    background-color: #e2e3e5;
+    color: #383d41;
+  }

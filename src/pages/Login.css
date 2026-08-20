@@ -1,0 +1,139 @@
+/* Container principal centralizado na tela */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 380px;
+  margin: 60px auto;
+  padding: 40px 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05), 0 2px 6px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Título moderno */
+.login-container h2 {
+  color: #1a1a1a;
+  margin: 0 0 30px 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+/* Campos de entrada (Inputs) */
+.login-container input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background-color: #f8fafc;
+  color: #334155;
+  font-size: 0.95rem;
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+/* Efeito de foco no input */
+.login-container input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.15);
+}
+
+/* Botão de Enviar */
+.login-container button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  background-color: #1e293b;
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+/* Efeitos no botão */
+.login-container button:hover {
+  background-color: #0f172a;
+}
+
+.login-container button:active {
+  transform: scale(0.98);
+}
+
+/* Texto da mensagem de erro */
+.login-container p:nth-of-type(1) {
+  margin: 0 0 15px 0;
+  font-size: 0.85rem;
+  color: #ef4444;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* Link de Esqueceu a Senha */
+.login-container p:nth-of-type(2) {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #64748b;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.login-container p:nth-of-type(2):hover {
+  color: #3b82f6;
+  text-decoration: underline;
+}
+
+/* Botão discreto para ver as credenciais */
+.btn-dica {
+  background: none !important;
+  border: none !important;
+  color: #3b82f6 !important;
+  font-size: 0.8rem !important;
+  font-weight: 500 !important;
+  text-decoration: underline;
+  margin-top: 15px !important;
+  margin-bottom: 0 !important;
+  padding: 0 !important;
+  width: auto !important;
+  cursor: pointer;
+}
+
+.btn-dica:hover {
+  color: #1d4ed8 !important;
+  background: none !important;
+}
+
+/* Painel moderno de exibição dos logins */
+.credenciais-box {
+  margin-top: 15px;
+  padding: 12px;
+  background-color: #f1f5f9;
+  border-left: 4px solid #3b82f6;
+  border-radius: 4px;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.credenciais-box h4 {
+  margin: 0 0 6px 0;
+  font-size: 0.85rem;
+  color: #475569;
+}
+
+.credenciais-box p {
+  margin: 4px 0 !important;
+  font-size: 0.8rem !important;
+  color: #64748b !important;
+  text-align: left !important;
+}
